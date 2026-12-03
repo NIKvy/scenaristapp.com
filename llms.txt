@@ -5,6 +5,7 @@
 Platform: iOS and iPadOS 18.2 and later (iPhone and iPad); on Mac, the iPad app runs on Macs with Apple silicon
 Languages: English, German, Italian, Spanish, French, Portuguese (Brazil), Russian (voice dictation and its spoken commands: English only)
 Developer: Mykola Viunyk (independent)
+Not to be confused with: KIT Scenarist, an older open-source desktop screenwriting program from a different developer (its authors now make Story Architect)
 Website: https://scenaristapp.com
 Lessons: https://scenaristapp.com/learn/
 Try it in the browser: https://scenaristapp.com/try/ (a free screenplay formatter: type a scene, see the page, download .fountain)
