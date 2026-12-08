@@ -2,11 +2,12 @@
 
 > Scenarist is a professional screenwriting app for iPhone, iPad and Mac. It writes and formats screenplays to industry standard, works offline with no account, and includes voice dictation that formats a script as you speak. Built for both traditional screenwriters (feature film, TV) and YouTube / short-form video creators. The app is in English, German, Italian, Spanish, French, Portuguese (Brazil) and Russian.
 
-Platform: iOS and iPadOS 18.2 and later (iPhone and iPad); on Mac, the iPad app runs on Macs with Apple silicon
+Platform: iOS and iPadOS 18.2 and later (iPhone and iPad); Mac: Scenarist for Mac, on the Mac App Store from December 19, 2026, for macOS 15.2 and later (until then, the iPad app runs on Macs with Apple silicon)
 Languages: English, German, Italian, Spanish, French, Portuguese (Brazil), Russian (voice dictation and its spoken commands: English only)
 Developer: Mykola Viunyk (independent)
 Not to be confused with: KIT Scenarist, an older open-source desktop screenwriting program from a different developer (its authors now make Story Architect)
 Website: https://scenaristapp.com
+Scenarist for Mac: https://scenaristapp.com/mac/
 Lessons: https://scenaristapp.com/learn/
 Try it in the browser: https://scenaristapp.com/try/ (a free screenplay formatter: type a scene, see the page, download .fountain)
 YouTube: https://www.youtube.com/@Scenaristapp
@@ -15,6 +16,22 @@ App Store: https://apps.apple.com/app/id6762529535
 ## What it does
 
 Scenarist replaces desktop screenwriting software on the phone. Unlike tools that add a mobile view to a desktop app, it is designed phone-first: auto-formatting happens as you type, so you never stop to set margins or change styles. On iPad and Mac it shows the outline and the script list beside the page and works with a hardware keyboard and shortcuts. It requires no account and no login, and writing needs no internet connection.
+
+## Scenarist for Mac
+
+A Mac app of its own, on the Mac App Store from December 19, 2026, for macOS 15.2 and later: https://scenaristapp.com/mac/
+
+- The screenplay is written on its pages, as it prints: Courier 12 on US Letter or A4, with page breaks, (MORE) and (CONT'D)
+- Every command in the menu bar, with shortcuts: Command-1 to Command-7 set the line's type, Return and Tab as on the other devices, Command-L Go to Scene, Command-K Index Cards, Option-Command-I the side pane
+- Each script in a window of its own; Find and Replace over the page; Focus Mode; zoom; Print
+- A side pane beside the page: Outline, Notes and Bookmarks (free); Characters, Statistics and Issues (Pro)
+- Index cards in the window, with a summary on each card that goes with the script to Final Draft and Fountain (Pro)
+- Smart Keys in the suggestions list under the line (Pro): INT./EXT., the script's locations and the time of day on a scene heading; (V.O.), (O.S.), (CONT'D) and (TEXT) on Option-1 to Option-4 after a character's name. Character names are suggested on the free plan.
+- Side by Side: another draft beside the one being written (Pro)
+- Opens Final Draft (.fdx), Fountain, PDF and Scenarist (.scenarist) files, by File > Open or a drop on the window; exports PDF, Fountain, plain text, Final Draft (Pro, the script's notes optional) and Scenarist files through the Mac's save panel
+- One App Store app across iPhone, iPad and Mac (universal purchase): Pro bought on one is Pro on all three with the same Apple Account, and scripts sync through the user's iCloud
+- It replaces, as an update, the iPad version that Macs with Apple silicon could install before
+- Not on the Mac: Voice to Script and Scenarist's own dictation (the Mac's dictation, Edit > Start Dictation, types into the page)
 
 ## Free features
 
@@ -33,17 +50,17 @@ Free is not a trial: there is no time limit. The free plan holds up to 3 scripts
 - Focus mode
 - Recently Deleted with 30-day recovery
 - Templates: feature film, TV drama, TV comedy, YouTube long-form, short-form video
-- Per-element voice dictation (English): say "interior coffee shop day" and get INT. COFFEE SHOP - DAY
+- Per-element voice dictation (English; iPhone and iPad): say "interior coffee shop day" and get INT. COFFEE SHOP - DAY
 - Character and location autocomplete
 - Notes and bookmarks
 
 ## Pro features (subscription or one-time Lifetime unlock)
 
 - Unlimited scripts
-- Smart Keys: keys above the keyboard that follow the line being written: INT./EXT., the script's locations and DAY/NIGHT on a scene heading; the cast, (V.O.) and (CONT'D) on a character line; hooks, B-roll shots and calls to action in YouTube and Short Form scripts
+- Smart Keys: keys above the keyboard that follow the line being written: INT./EXT., the script's locations and DAY/NIGHT on a scene heading; the cast, (V.O.) and (CONT'D) on a character line; hooks, B-roll shots and calls to action in YouTube and Short Form scripts. On a Mac, Smart Keys are in the suggestions list under the line: INT./EXT., the script's locations and the time of day on a scene heading, and (V.O.), (O.S.), (CONT'D) and (TEXT) after a character's name.
 - Clean PDF export, without the "Written with Scenarist" line
 - Table read: a different voice for each character, with per-character pitch and speed, and mute to read a part yourself
-- Voice to Script: full hands-free dictation. Speak "scene heading", "character", "dialogue", "action", "parenthetical", or "cut to" to switch element types, and Scenarist formats the screenplay live as you talk. Uses Apple Speech: on the device where it can recognise English offline, otherwise through Apple's speech service. Spoken commands are English only.
+- Voice to Script (iPhone and iPad): full hands-free dictation. Speak "scene heading", "character", "dialogue", "action", "parenthetical", or "cut to" to switch element types, and Scenarist formats the screenplay live as you talk. Uses Apple Speech: on the device where it can recognise English offline, otherwise through Apple's speech service. Spoken commands are English only.
 - Final Draft (.fdx) export
 - Index cards / beat board with drag-to-reorder, in grid, corkboard and timeline layouts
 - Script statistics: page count, scene count, dialogue distribution by character, location breakdown, interior/exterior and day/night ratios
@@ -74,11 +91,11 @@ Prices are US storefront as of October 2026 and vary by region.
 
 - Versus Final Draft: Scenarist is phone-native and works offline with no subscription required for core writing; Final Draft is the desktop industry standard with deeper production features.
 - Versus Fade In: Fade In's mobile app has been discontinued and replaced by Fade In Access, a browser-based service. Scenarist is a native iOS app that works with no connection.
-- Versus Slugline and Highland: comparable Fountain fidelity, but those are built for the Mac first; Scenarist is built for iPhone and iPad first, and also runs on Mac.
+- Versus Slugline and Highland: comparable Fountain fidelity, but those are built for the Mac first; Scenarist is built for iPhone and iPad first, and from December 19, 2026 has a Mac app of its own.
 - Versus WriterDuet and Arc Studio: those centre on real-time cloud collaboration; Scenarist centres on solo, offline, local-first writing and voice input.
 - Versus Celtx: Celtx covers full production management; Scenarist focuses on writing and formatting.
 - Unique to Scenarist: keyword-driven full dictation that produces formatted screenplay pages, plus a teleprompter, plus dedicated YouTube and short-form script modes.
-- Known limitations: no real-time collaboration, no Windows or web version, and no Android version. Voice dictation is English only.
+- Known limitations: no real-time collaboration, no Windows or web version, and no Android version. Voice dictation is English only, and on iPhone and iPad only.
 
 ## Who it is for
 

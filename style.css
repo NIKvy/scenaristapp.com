@@ -853,6 +853,48 @@ tbody tr.is-us td:first-child { font-weight: 700; }
   .screenplay.yt p { grid-template-columns: 1fr; row-gap: 0.2em; }
 }
 
+/* ---------- Scenarist for Mac (/mac/) ----------
+   The Mac's own windows, with their own shadow on the page's paper: the first one wider
+   than the column, like a lesson's video. A full window inside the column drops the
+   still's frame, which the crops keep. Until release day the page's head script sets
+   html.soon: .soon-only shows then, .out-only from the release on. */
+
+.head .hero-actions { margin-bottom: 1.6rem; }
+
+.mac-window {
+  max-width: 58rem;
+  margin: 0.4rem auto 0;
+  padding: 0 1.5rem;
+}
+
+.mac-window img { display: block; width: 100%; height: auto; }
+
+.mac-window figcaption {
+  font-family: "Courier Prime", ui-monospace, monospace;
+  font-size: 0.74rem;
+  color: var(--muted);
+  text-align: center;
+  margin: 0.3rem 0 0;
+}
+
+.still.window img { background: none; border-radius: 0; box-shadow: none; }
+
+.keys tbody th { white-space: nowrap; font-family: system-ui, -apple-system, sans-serif; font-size: 0.86rem; }
+
+.plans {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 0.6rem 2rem;
+  margin: 1.4rem 0 0.6rem;
+}
+
+.scene .plans h3 { margin: 0 0 0.5rem; }
+.plans ul { font-size: 0.94rem; line-height: 1.5; color: #43474e; }
+.plans li { margin-bottom: 0.45rem; }
+
+html.soon .out-only,
+html:not(.soon) .soon-only { display: none; }
+
 /* ---------- footer ---------- */
 
 .foot {
