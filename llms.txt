@@ -21,6 +21,8 @@ Scenarist replaces desktop screenwriting software on the phone. Unlike tools tha
 
 A Mac app of its own, on the Mac App Store from December 19, 2026, for macOS 15.2 and later: https://scenaristapp.com/mac/
 
+Video: How to write a screenplay on a Mac, step by step, in Scenarist for Mac (3:50): https://www.youtube.com/watch?v=hlcDFUZi9mk
+
 - The screenplay is written on its pages, as it prints: Courier 12 on US Letter or A4, with page breaks, (MORE) and (CONT'D)
 - Every command in the menu bar, with shortcuts: Command-1 to Command-7 set the line's type, Return and Tab as on the other devices, Command-L Go to Scene, Command-K Index Cards, Option-Command-I the side pane
 - Each script in a window of its own; Find and Replace over the page; Focus Mode; zoom; Print

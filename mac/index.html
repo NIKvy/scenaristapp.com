@@ -36,6 +36,7 @@ if (Date.now() < Date.UTC(2026, 11, 19, 8)) document.documentElement.className =
     {
       "@type": "SoftwareApplication",
       "@id": "https://scenaristapp.com/mac/#app",
+      "video": { "@id": "https://scenaristapp.com/mac/#video" },
       "name": "Scenarist for Mac",
       "alternateName": ["Scenarist", "Scenarist screenwriting app for Mac"],
       "applicationCategory": "Productivity",
@@ -76,6 +77,33 @@ if (Date.now() < Date.UTC(2026, 11, 19, 8)) document.documentElement.className =
         "priceCurrency": "USD",
         "description": "Free for up to three scripts. Pro, monthly, yearly or a one-time Lifetime unlock, covers iPhone, iPad and Mac."
       }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://scenaristapp.com/mac/#video",
+      "name": "How to Write a Screenplay on a Mac (Step-by-Step Tutorial)",
+      "description": "A properly formatted screenplay written on a Mac from a blank page, in Scenarist for Mac: scene headings, action, characters and dialogue, parentheticals, V.O. and O.S., transitions and the keys that make it fast; then the side pane, Index Cards, Go to Scene, export to PDF and Final Draft, and print.",
+      "thumbnailUrl": ["https://scenaristapp.com/mac/img/mac-video-poster.jpg"],
+      "uploadDate": "2026-12-14",
+      "duration": "PT3M50S",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/hlcDFUZi9mk",
+      "contentUrl": "https://www.youtube.com/watch?v=hlcDFUZi9mk",
+      "inLanguage": "en",
+      "publisher": { "@type": "Organization", "name": "Scenarist", "url": "https://scenaristapp.com/", "logo": { "@type": "ImageObject", "url": "https://scenaristapp.com/AppIcon.png" } },
+      "hasPart": [
+        { "@type": "Clip", "name": "A screenplay page, written on a Mac", "startOffset": 0, "endOffset": 14, "url": "https://www.youtube.com/watch?v=hlcDFUZi9mk&t=0s" },
+        { "@type": "Clip", "name": "Start a new script", "startOffset": 14, "endOffset": 40, "url": "https://www.youtube.com/watch?v=hlcDFUZi9mk&t=14s" },
+        { "@type": "Clip", "name": "Scene headings", "startOffset": 40, "endOffset": 60, "url": "https://www.youtube.com/watch?v=hlcDFUZi9mk&t=40s" },
+        { "@type": "Clip", "name": "Action", "startOffset": 60, "endOffset": 77, "url": "https://www.youtube.com/watch?v=hlcDFUZi9mk&t=60s" },
+        { "@type": "Clip", "name": "Characters, dialogue and Tab", "startOffset": 77, "endOffset": 101, "url": "https://www.youtube.com/watch?v=hlcDFUZi9mk&t=77s" },
+        { "@type": "Clip", "name": "Character names and V.O.", "startOffset": 101, "endOffset": 120, "url": "https://www.youtube.com/watch?v=hlcDFUZi9mk&t=101s" },
+        { "@type": "Clip", "name": "Transitions and the next scene", "startOffset": 120, "endOffset": 140, "url": "https://www.youtube.com/watch?v=hlcDFUZi9mk&t=120s" },
+        { "@type": "Clip", "name": "O.S., FADE OUT. and the page", "startOffset": 140, "endOffset": 158, "url": "https://www.youtube.com/watch?v=hlcDFUZi9mk&t=140s" },
+        { "@type": "Clip", "name": "Outline, Notes, Characters, Statistics", "startOffset": 158, "endOffset": 176, "url": "https://www.youtube.com/watch?v=hlcDFUZi9mk&t=158s" },
+        { "@type": "Clip", "name": "Index Cards and Go to Scene", "startOffset": 176, "endOffset": 188, "url": "https://www.youtube.com/watch?v=hlcDFUZi9mk&t=176s" },
+        { "@type": "Clip", "name": "Export, print, and the iPhone", "startOffset": 188, "endOffset": 204, "url": "https://www.youtube.com/watch?v=hlcDFUZi9mk&t=188s" },
+        { "@type": "Clip", "name": "Free and Pro", "startOffset": 204, "endOffset": 230, "url": "https://www.youtube.com/watch?v=hlcDFUZi9mk&t=204s" }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -121,12 +149,33 @@ if (Date.now() < Date.UTC(2026, 11, 19, 8)) document.documentElement.className =
   </div>
 </div>
 
-<figure class="mac-window">
-  <img src="/mac/img/mac-hero-1800.webp" srcset="/mac/img/mac-hero-900.webp 900w, /mac/img/mac-hero-1800.webp 1800w" sizes="(min-width: 58rem) 55rem, calc(100vw - 3rem)" width="1800" height="1161" alt="Scenarist on a Mac: the library of scripts at the left, the screenplay on its pages in the middle, and the Outline of its scenes at the right">
-  <figcaption>The library, the script on its pages, and its Outline beside it.</figcaption>
+<figure class="video" id="video" data-yt="hlcDFUZi9mk" data-title="How to Write a Screenplay on a Mac (Step-by-Step Tutorial)">
+  <div class="video-frame">
+    <button class="video-poster" type="button" aria-label="Play the video, how to write a screenplay on a Mac, 3 minutes 50 seconds. Loads the player from YouTube.">
+      <img src="/mac/img/mac-video-poster-1280.webp" srcset="/mac/img/mac-video-poster-640.webp 640w, /mac/img/mac-video-poster-1280.webp 1280w" sizes="(min-width: 58rem) 55rem, 100vw" width="1280" height="720" alt="How to write a screenplay on a Mac, step by step: a page of a screenplay in Scenarist for Mac">
+      <span class="video-play" aria-hidden="true">Play <span class="video-len">3:50</span></span>
+    </button>
+  </div>
+  <figcaption class="video-note">A screenplay written on a Mac from a blank page, step by step. Nothing loads from YouTube until you press play; then it plays in YouTube&rsquo;s privacy-enhanced mode. <a href="https://www.youtube.com/watch?v=hlcDFUZi9mk">Watch on YouTube</a></figcaption>
 </figure>
 
 <div class="wrap">
+  <p class="chapters-label">Chapters</p>
+  <ol class="chapters two-col">
+    <li><a href="https://www.youtube.com/watch?v=hlcDFUZi9mk&amp;t=0s" data-t="0"><span class="t">0:00</span><span>A screenplay page, written on a Mac</span></a></li>
+    <li><a href="https://www.youtube.com/watch?v=hlcDFUZi9mk&amp;t=14s" data-t="14"><span class="t">0:14</span><span>Start a new script</span></a></li>
+    <li><a href="https://www.youtube.com/watch?v=hlcDFUZi9mk&amp;t=40s" data-t="40"><span class="t">0:40</span><span>Scene headings</span></a></li>
+    <li><a href="https://www.youtube.com/watch?v=hlcDFUZi9mk&amp;t=60s" data-t="60"><span class="t">1:00</span><span>Action</span></a></li>
+    <li><a href="https://www.youtube.com/watch?v=hlcDFUZi9mk&amp;t=77s" data-t="77"><span class="t">1:17</span><span>Characters, dialogue and Tab</span></a></li>
+    <li><a href="https://www.youtube.com/watch?v=hlcDFUZi9mk&amp;t=101s" data-t="101"><span class="t">1:41</span><span>Character names and V.O.</span></a></li>
+    <li><a href="https://www.youtube.com/watch?v=hlcDFUZi9mk&amp;t=120s" data-t="120"><span class="t">2:00</span><span>Transitions and the next scene</span></a></li>
+    <li><a href="https://www.youtube.com/watch?v=hlcDFUZi9mk&amp;t=140s" data-t="140"><span class="t">2:20</span><span>O.S., FADE OUT. and the page</span></a></li>
+    <li><a href="https://www.youtube.com/watch?v=hlcDFUZi9mk&amp;t=158s" data-t="158"><span class="t">2:38</span><span>Outline, Notes, Characters, Statistics</span></a></li>
+    <li><a href="https://www.youtube.com/watch?v=hlcDFUZi9mk&amp;t=176s" data-t="176"><span class="t">2:56</span><span>Index Cards and Go to Scene</span></a></li>
+    <li><a href="https://www.youtube.com/watch?v=hlcDFUZi9mk&amp;t=188s" data-t="188"><span class="t">3:08</span><span>Export, print, and the iPhone</span></a></li>
+    <li><a href="https://www.youtube.com/watch?v=hlcDFUZi9mk&amp;t=204s" data-t="204"><span class="t">3:24</span><span>Free and Pro</span></a></li>
+  </ol>
+
   <section class="scene" data-rev="white" id="pages">
     <span class="eyebrow">Scene heading</span>
     <h2>Your script on real pages</h2>
@@ -323,5 +372,6 @@ if (Date.now() < Date.UTC(2026, 11, 19, 8)) document.documentElement.className =
     <p>&copy; 2026 Mykola Viunyk &middot; <a href="/">scenaristapp.com</a> &middot; <a href="https://www.youtube.com/@Scenaristapp">YouTube</a> &middot; <a href="mailto:support@scenaristapp.com">Support</a> &middot; <a href="/privacy.html">Privacy</a> &middot; <a href="/terms.html">Terms</a></p>
   </div>
 </footer>
+<script src="/learn/lesson.js" defer></script>
 </body>
 </html>
