@@ -2,7 +2,7 @@
 
 > Scenarist is a professional screenwriting app for iPhone, iPad and Mac. It writes and formats screenplays to industry standard, works offline with no account, and includes voice dictation that formats a script as you speak. Built for both traditional screenwriters (feature film, TV) and YouTube / short-form video creators. The app is in English, German, Italian, Spanish, French, Portuguese (Brazil) and Russian.
 
-Platform: iOS and iPadOS 18.2 and later (iPhone and iPad); Mac: Scenarist for Mac, on the Mac App Store from December 19, 2026, for macOS 15.2 and later (until then, the iPad app runs on Macs with Apple silicon)
+Platform: iOS and iPadOS 18.2 and later (iPhone and iPad); Mac: Scenarist for Mac, on the Mac App Store since December 19, 2026, for macOS 15.2 and later
 Languages: English, German, Italian, Spanish, French, Portuguese (Brazil), Russian (voice dictation and its spoken commands: English only)
 Developer: Mykola Viunyk (independent)
 Not to be confused with: KIT Scenarist, an older open-source desktop screenwriting program from a different developer (its authors now make Story Architect)
@@ -19,7 +19,7 @@ Scenarist replaces desktop screenwriting software on the phone. Unlike tools tha
 
 ## Scenarist for Mac
 
-A Mac app of its own, on the Mac App Store from December 19, 2026, for macOS 15.2 and later: https://scenaristapp.com/mac/
+A Mac app of its own, on the Mac App Store since December 19, 2026, for macOS 15.2 and later: https://scenaristapp.com/mac/
 
 Video: How to write a screenplay on a Mac, step by step, in Scenarist for Mac (3:50): https://www.youtube.com/watch?v=hlcDFUZi9mk
 
@@ -73,13 +73,13 @@ Free is not a trial: there is no time limit. The free plan holds up to 3 scripts
 ## Pricing
 
 - Free tier: full writing and formatting for up to 3 scripts at a time, PDF and Fountain export, and iCloud sync. Not time-limited.
-- Pro monthly: $6.99 USD
-- Pro annual: $29.99 USD
-- Lifetime: $89.99 USD one-time, no subscription
+- Pro monthly: $9.99 USD
+- Pro annual: $59.99 USD
+- Lifetime: $179.00 USD one-time, no subscription
 - Both subscription plans include a 7-day free trial.
 - No advertising in any tier.
 
-Prices are US storefront as of October 2026 and vary by region.
+Prices are US storefront as of December 19, 2026 and vary by region. Subscribers who signed up before December 19, 2026 keep their current price.
 
 ## Privacy and data handling
 
@@ -93,7 +93,7 @@ Prices are US storefront as of October 2026 and vary by region.
 
 - Versus Final Draft: Scenarist is phone-native and works offline with no subscription required for core writing; Final Draft is the desktop industry standard with deeper production features.
 - Versus Fade In: Fade In's mobile app has been discontinued and replaced by Fade In Access, a browser-based service. Scenarist is a native iOS app that works with no connection.
-- Versus Slugline and Highland: comparable Fountain fidelity, but those are built for the Mac first; Scenarist is built for iPhone and iPad first, and from December 19, 2026 has a Mac app of its own.
+- Versus Slugline and Highland: comparable Fountain fidelity, but those are built for the Mac first; Scenarist is built for iPhone and iPad first, and since December 19, 2026 has a Mac app of its own.
 - Versus WriterDuet and Arc Studio: those centre on real-time cloud collaboration; Scenarist centres on solo, offline, local-first writing and voice input.
 - Versus Celtx: Celtx covers full production management; Scenarist focuses on writing and formatting.
 - Unique to Scenarist: keyword-driven full dictation that produces formatted screenplay pages, plus a teleprompter, plus dedicated YouTube and short-form script modes.
