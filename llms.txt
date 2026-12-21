@@ -42,7 +42,7 @@ Free is not a trial: there is no time limit. The free plan holds up to 3 scripts
 - Industry-standard screenplay auto-formatting: scene heading, action, character, dialogue, parenthetical, transition, shot
 - Up to 3 scripts at a time, with every editing tool
 - Export to PDF and Fountain (.fountain). Free PDFs carry a small "Written with Scenarist" line at the foot of each page.
-- Import from Final Draft (.fdx) and Fountain, including title page data
+- Import from Final Draft (.fdx) and Fountain, including title page data, and from PDF (a PDF with text; scans can't be read)
 - iCloud sync across iPhone, iPad and Mac, no account or signup required
 - Outline view and scene navigator
 - Find and replace
